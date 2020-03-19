@@ -9,6 +9,12 @@ In case of function based component, object passed as an argument.
 To access: props.keyname
 In case of class based component. It adds as an property. To access: this.props.keyname
 
+# **State**
+The main purpose of state is UI render based on some data and later we can change the data. The state is similar to the props, but it is private and fully controlled by the component. It is an object and it can hold any type of value (like number, string,boolean,array or object) that belongs to the component.
+this.state={}
+Refer to the state object anywhere in the component by using this.state.propertyName.
+To update a value in the state object by using this.setState() method. When a value in the state object changes, the component will re-render, UI is updated according to the new values.
+
 # **CSS Modules**
 -->Components are modular and independant. Having global styles is the only dependency between different components. CSS module creates a local scope for the css classes. It makes our components completely independent and saves our app from all the troubles of global classes.
 It creates unique class name for all the classes that we write using file name, class name and hash value. 
