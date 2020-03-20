@@ -35,8 +35,11 @@ Eg: this.state={
 # **Updating Cycle:**
 It is executed whenever you called the setState() method.
 -->shouldComponentUpdate(nextProps, nextState): it decide whether to update or not ? It returns true: means the component needs to update.
-Eg: shouldComponentUpdate(){
-      return true;
+Eg: shouldComponentUpdate(nextProps, nextState){
+     if(nextState.count>= this.props.mincount && nextState.count<= this.props.maxcount){
+             return true;
+          }
+             return false;
      }
 (whatever the values passed in the setState() method is access in the shouldComponentUpdate()).
 -->render()
