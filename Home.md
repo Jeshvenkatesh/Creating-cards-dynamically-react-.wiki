@@ -38,6 +38,7 @@ It is executed whenever you called the setState() method.
 Eg: shouldComponentUpdate(){
       return true;
      }
+(whatever the values passed in the setState() method is access in the shouldComponentUpdate()).
 -->render()
 -->render childcomponent()
 -->componentDidUpdate()
