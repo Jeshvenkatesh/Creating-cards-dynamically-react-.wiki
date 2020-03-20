@@ -20,7 +20,8 @@ To update a value in the state object by using this.setState() method. When a va
 It creates unique class name for all the classes that we write using file name, class name and hash value. 
 create css module file: filename.module.css
 
-# **==>Note:** Whenever setstate() method is called you pass some data to it. using this data it updates the state object. Once the state object is updated it calls render() method and whatever the code inside the render method is executed again using the updated state value so UI is updated with new state object.
+# **==>Note:** 
+Whenever setstate() method is called you pass some data to it. using this data it updates the state object. Once the state object is updated it calls render() method and whatever the code inside the render method is executed again using the updated state value so UI is updated with new state object.
 
 # **Creation cycle:**
 -->Inside the constructor, use props to set default state. (Behind the scenes it is called)
@@ -30,3 +31,13 @@ Eg: this.state={
 -->render() is called. Whenever render() method is called, whatever the JSX code is written that is mounted in the browser Dom and that is visible.
 --> render child components
 -->Final lifecycle callback function is called ComponentDidMount(): It tells that successfully component is mounted. 
+
+# **Updating Cycle:**
+It is executed whenever you called the setState() method.
+-->shouldComponentUpdate(nextProps, nextState): it decide whether to update or not ? It returns true: means the component needs to update.
+Eg: shouldComponentUpdate(){
+      return true;
+     }
+-->render()
+-->render childcomponent()
+-->componentDidUpdate()
