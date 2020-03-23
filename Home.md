@@ -52,3 +52,6 @@ A promise has three states:
 a)Pending: This means the operation is going out.
 b)Fulfilled : This means the operation is completed.
 c)Rejected : The operation did not complete and an error can be thrown.
+
+then() method is called when the resolve() is executed. It receives data passed in the resolve() method as argument.
+catch() method is called when the reject() is executed. It  receives data passed in the reject() method as argument.
