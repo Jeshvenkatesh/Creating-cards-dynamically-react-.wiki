@@ -45,3 +45,10 @@ Eg: shouldComponentUpdate(nextProps, nextState){
 -->render()
 -->render childcomponent()
 -->componentDidUpdate()
+
+# **Promises**
+A promise is used to handle the asynchronous results of an operation. It defers the execution of the code block until an asynchronous request is completed. This way other operations keep running without interruption.
+A promise has three states:
+a)Pending: This means the operation is going out.
+b)Fulfilled : This means the operation is completed.
+c)Rejected : The operation did not complete and an error can be thrown.
