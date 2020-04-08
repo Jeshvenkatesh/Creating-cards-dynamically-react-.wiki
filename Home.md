@@ -63,3 +63,18 @@ In OOP we combine the variables and related functions into a unit. This unit is 
 **Encapsulation **refers to enclosing all the functionalities of an object within that object so that the object’s internal workings (its methods and properties) are hidden from the rest of the application. This allows us to localize specific set of functionalities on objects.
 Classes are blueprints for creating objects. To create a new class we use the "class" keyword. A class consists of properties and methods. Javascript classes also supports Inheritance. To inherit the properties and methods of another class, the **extends **keyword is used.
 Object-Oriented Programming in JS is about two things: 1) Creating individual objects from a common object. 2) Inheritance
+
+# **Object:**
+An object is an unordered list of primitive data types (and sometimes reference data types) that is stored as a series of name-value pairs. Each item in the list is called a property (functions are called methods). Property names can be a string or a number, but if the property name is a number, it has to be accessed with the bracket notation.
+ var ageGroup = {30: "Children", 100:"Very Old"};
+console.log(ageGroup["30"]); // Children
+One of the main differences between** reference data type and primitive data types** is reference data type’s value is stored as a reference, it is not stored directly on the variable, as a value.
+
+var person = {name: "Kobe"};
+var anotherPerson = person;
+person.name = "Bryant";
+console.log(anotherPerson.name); // Bryant
+console.log(person.name); // Bryant
+
+
+
