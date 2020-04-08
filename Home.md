@@ -75,6 +75,51 @@ var anotherPerson = person;
 person.name = "Bryant";
 console.log(anotherPerson.name); // Bryant
 console.log(person.name); // Bryant
+These are the two common ways to create objects: 
+1)Object Literals:
+var mango = {
+color: "yellow",
+shape: "round",
+sweetness: 8,
+
+howSweetAmI: function () {
+console.log("Hmm Hmm Good");
+}
+}
+2)Object Constructor:
+
+ A constructor is a function used for initializing new objects, and you use the new keyword to call the constructor.
+The two primary ways of accessing properties of an object are with dot notation and bracket notation. 
+## **Own and Inherited Properties**
+To find out if a property exists on an object (either as an inherited or an own property), you use the in operator
+eg: var school = {schoolName:"MIT"};
+console.log("schoolName" in school);  // true
+To find out if an object has a specific property as one of its own property, you use the **hasOwnProperty** method.
+var school = {schoolName:"MIT"};
+console.log(school.hasOwnProperty ("schoolName"));  // true
+## **Accessing and Enumerating Properties on Objects**
+// Create a new school object with 3 own properties: schoolName, schoolAccredited, and schoolLocation.
+var school = {schoolName:"MIT", schoolAccredited: true, schoolLocation:"Massachusetts"};
+
+//Use of the for/in loop to access the properties in the school object
+for (var eachItem in school) {
+console.log(eachItem); // Prints schoolName, schoolAccredited, schoolLocation
+
+}
+## **Serialize and Deserialize Objects**
+To transfer your objects via HTTP, you will need to serialize it (convert it to a string); you can use the JSON.stringify function to serialize your objects.  so we cannot access the properties with dot notation (like christmasListStr.mike). To Deserialize your object (convert it to an object from a string), you use the JSON.parse function.
+
+// To print a stringified object with formatting, add "null" and "4" as parameters:
+JSON.stringify (christmasList, null, 4);
+// "{
+    "mike": "Book",
+    "jason": "sweater",
+    "chels": "iPad"
+}"
+var christmasListStr = '{"mike":"Book","jason":"sweater","chels":"iPad"}';
+// Let’s convert it to an object
+var christmasListObj = JSON.parse (christmasListStr)
+
 
 
 
