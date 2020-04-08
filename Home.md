@@ -56,3 +56,10 @@ c)Rejected : The operation did not complete and an error can be thrown.
 
 then() method is called when the resolve() is executed. It receives data passed in the resolve() method as argument.
 catch() method is called when the reject() is executed. It  receives data passed in the reject() method as argument.
+
+# **OOP**
+In OOP we combine the variables and related functions into a unit. This unit is called an Object. The variables are called object properties and functions are called as object methods. Building applications with objects allows us to adopt some valuable techniques: Inheritance, Polymorphism and Encapsulation. With inheritance and encapsulation—to easily reuse code and abstract functionalities into specialized objects.
+**Inheritance** refers to an object being able to inherit methods and properties from a parent object.
+**Encapsulation **refers to enclosing all the functionalities of an object within that object so that the object’s internal workings (its methods and properties) are hidden from the rest of the application. This allows us to localize specific set of functionalities on objects.
+Classes are blueprints for creating objects. To create a new class we use the "class" keyword. A class consists of properties and methods. Javascript classes also supports Inheritance. To inherit the properties and methods of another class, the **extends **keyword is used.
+Object-Oriented Programming in JS is about two things: 1) Creating individual objects from a common object. 2) Inheritance
